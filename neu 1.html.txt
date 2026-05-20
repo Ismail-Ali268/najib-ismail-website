@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Messi vs Ronaldo</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:
+      radial-gradient(circle at top, #2a2a2a, #0f0f0f);
+      color:white;
+      padding:30px;
+    }
+
+    header{
+      text-align:center;
+      margin-bottom:50px;
+    }
+
+    header h1{
+      font-size:2.8rem;
+      color:gold;
+      text-shadow:0 0 15px rgba(255,215,0,0.6);
+      margin-bottom:10px;
+    }
+
+    header p{
+      color:#bbb;
+      font-size:1.1rem;
+    }
+
+    .container{
+      display:flex;
+      justify-content:center;
+      gap:40px;
+      flex-wrap:wrap;
+    }
+
+    .card{
+      background: linear-gradient(145deg, #2f2f2f, #1f1f1f);
+      width:320px;
+      padding:25px;
+      border-radius:15px;
+      text-align:center;
+      box-shadow:0 10px 25px rgba(0,0,0,0.6);
+      transition:0.4s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+      box-shadow:0 0 25px gold;
+    }
+
+    .card img{
+      width:100%;
+      height:350px;
+      object-fit:cover;
+      border-radius:12px;
+      margin-bottom:15px;
+      border:2px solid gold;
+    }
+
+    .card h2{
+      color:gold;
+      margin-bottom:15px;
+      letter-spacing:1px;
+    }
+
+    ul{
+      list-style:none;
+      text-align:left;
+    }
+
+    ul li{
+      padding:10px;
+      border-bottom:1px solid #444;
+      font-size:0.95rem;
+    }
+
+    ul li span{
+      color:gold;
+      font-weight:bold;
+    }
+
+    /* STATISTIKEN */
+
+    .stats-section{
+      margin-top:70px;
+      background:#1c1c1c;
+      padding:30px;
+      border-radius:15px;
+      width:90%;
+      margin-left:auto;
+      margin-right:auto;
+      box-shadow:0 0 20px rgba(0,0,0,0.5);
+    }
+
+    .stats-section h2{
+      text-align:center;
+      color:gold;
+      margin-bottom:30px;
+      font-size:2rem;
+    }
+
+    .stat{
+      margin-bottom:25px;
+    }
+
+    .stat p{
+      margin-bottom:8px;
+      font-weight:bold;
+    }
+
+    .bar{
+      padding:12px;
+      border-radius:10px;
+      color:white;
+      margin-bottom:10px;
+    }
+
+    .messi{
+      background:#3498db;
+      width:85%;
+    }
+
+    .ronaldo{
+      background:#f39c12;
+      width:75%;
+    }
+
+    /* TROPHIES */
+
+    .trophies{
+      margin-top:70px;
+      display:flex;
+      justify-content:center;
+      gap:25px;
+      flex-wrap:wrap;
+    }
+
+    .trophy-card{
+      background:#1f1f1f;
+      padding:25px;
+      width:250px;
+      border-radius:15px;
+      text-align:center;
+      border:1px solid gold;
+      transition:0.3s;
+    }
+
+    .trophy-card:hover{
+      transform:scale(1.05);
+      box-shadow:0 0 20px gold;
+    }
+
+    .trophy-card h3{
+      color:gold;
+      margin-bottom:15px;
+    }
+
+    /* GALERIE */
+
+    .gallery{
+      margin-top:70px;
+      display:flex;
+      justify-content:center;
+      gap:20px;
+      flex-wrap:wrap;
+    }
+
+    .gallery img{
+      width:260px;
+      height:180px;
+      object-fit:cover;
+      border-radius:15px;
+      border:2px solid gold;
+      transition:0.4s;
+    }
+
+    .gallery img:hover{
+      transform:scale(1.05);
+    }
+
+    /* EXTRA */
+
+    .extra{
+      margin-top:70px;
+      background:#1f1f1f;
+      padding:25px;
+      border-radius:12px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.5);
+      text-align:center;
+    }
+
+    .extra h3{
+      color:gold;
+      margin-bottom:10px;
+    }
+
+    footer{
+      margin-top:60px;
+      text-align:center;
+      color:#aaa;
+      font-size:0.95rem;
+    }
+
+    footer span{
+      color:gold;
+      font-weight:bold;
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width:768px){
+
+      .container{
+        flex-direction:column;
+        align-items:center;
+      }
+
+      .card{
+        width:90%;
+      }
+
+      .stats-section{
+        width:100%;
+      }
+
+      .gallery img{
+        width:90%;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>⚽ Messi vs Ronaldo ⚽</h1>
+    <p>Vergleich von zwei Fußball-Legenden</p>
+  </header>
+
+  <div class="container">
+
+    <!-- MESSI -->
+
+    <div class="card">
+
+      <img src="messi.jpg" alt="Lionel Messi">
+
+      <h2>Lionel Messi</h2>
+
+      <ul>
+        <li><span>Goals:</span> 830+</li>
+        <li><span>Assists:</span> 360+</li>
+        <li><span>Trophies:</span> 44</li>
+        <li><span>Teams:</span> Barcelona, PSG, Inter Miami</li>
+        <li><span>Ballon d'Or:</span> 8</li>
+      </ul>
+
+    </div>
+
+    <!-- RONALDO -->
+
+    <div class="card">
+
+      <img src="ronaldo.jpg" alt="Cristiano Ronaldo">
+
+      <h2>Cristiano Ronaldo</h2>
+
+      <ul>
+        <li><span>Goals:</span> 880+</li>
+        <li><span>Assists:</span> 250+</li>
+        <li><span>Trophies:</span> 35</li>
+        <li><span>Teams:</span> Sporting, Manchester United, Real Madrid, Juventus, Al Nassr</li>
+        <li><span>Ballon d'Or:</span> 5</li>
+      </ul>
+
+    </div>
+
+  </div>
+
+  <!-- STATISTIK -->
+
+  <section class="stats-section">
+
+    <h2>Karriere Statistiken</h2>
+
+    <div class="stat">
+      <p>Dribbling</p>
+      <div class="bar messi">Messi 95%</div>
+      <div class="bar ronaldo">Ronaldo 88%</div>
+    </div>
+
+    <div class="stat">
+      <p>Finishing</p>
+      <div class="bar messi">Messi 93%</div>
+      <div class="bar ronaldo">Ronaldo 96%</div>
+    </div>
+
+    <div class="stat">
+      <p>Playmaking</p>
+      <div class="bar messi">Messi 97%</div>
+      <div class="bar ronaldo">Ronaldo 82%</div>
+    </div>
+
+  </section>
+
+  <!-- TROPHÄEN -->
+
+  <section class="trophies">
+
+    <div class="trophy-card">
+      <h3>🏆 Ballon d'Or</h3>
+      <p>Messi: 8</p>
+      <p>Ronaldo: 5</p>
+    </div>
+
+    <div class="trophy-card">
+      <h3>⚽ Champions League</h3>
+      <p>Messi: 4</p>
+      <p>Ronaldo: 5</p>
+    </div>
+
+    <div class="trophy-card">
+      <h3>🌍 Weltmeisterschaft</h3>
+      <p>Messi: 1</p>
+      <p>Ronaldo: 0</p>
+    </div>
+
+  </section>
+
+  <!-- GALERIE -->
+
+  <section class="gallery">
+
+    <img src="messi.jpg">
+    <img src="ronaldo.jpg">
+    <img src="leonel messi.jpg">
+    <img src="cristiano-ronaldo.jpg">
+
+  </section>
+
+  <!-- EXTRA -->
+
+  <div class="extra">
+    <h3>everyone's opinions</h3>
+
+    <p>
+      the best goats in football history of all time
+    </p>
+
+  </div>
+
+  <footer>
+    <p>© 2025 Messi vs Ronaldo Website | <span>Najib</span></p>
+  </footer>
+
+</body>
+</html>
